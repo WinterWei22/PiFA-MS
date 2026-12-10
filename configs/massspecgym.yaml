@@ -1,0 +1,32 @@
+seed: 1
+batch_size: 256
+max_epochs: 100
+patience: 20
+gradient_clip_value: 5.0
+spectrum_length: 64
+
+model:
+  hidden_size: 512
+  mabnet_heads: 16
+  mabnet_layers: 4
+  edge_update: true
+  projection_dim: 512
+  dropout: 0.1
+  temperature: 0.07
+  lr: 0.0003
+  warmup_steps: 1000
+  lr_decay_rate: 0.825
+  weight_decay: 0.00001
+  unfreeze_epoch: 3
+  local_start_epoch: 10
+  local_threshold: 0.5
+  local_inverse_temperature: 5.0
+  global_weight: 1.0
+  local_weight: 0.5
+  frag_supervised_weight: 0.03
+
+fragment_annotation:
+  max_tree_depth: 3
+  max_broken_bonds: 6
+  top_peaks: 50
+  tolerance_ppm: 20

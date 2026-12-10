@@ -1,0 +1,16 @@
+name: pifa
+channels:
+  - pytorch
+  - dglteam
+  - pyg
+  - conda-forge
+dependencies:
+  - python=3.8
+  - pip=24.0
+  - pytorch::pytorch=1.9.1=py3.8_cuda11.1_cudnn8.0.5_0
+  - cudatoolkit=11.1
+  - conda-forge::mkl=2024.0.0
+  - dglteam::dgl-cuda11.1=0.8.2
+  - pyg::pytorch-scatter=2.0.9=py38_torch_1.9.0_cu111
+  - pip:
+      - -r requirements.txt

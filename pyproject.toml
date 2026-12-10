@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pifa-ms"
+version = "0.1.0"
+description = "Physics-informed fine-grained alignment for small-molecule MS/MS retrieval"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {file = "LICENSE"}
+
+[project.scripts]
+pifa-train = "ms_pred.train:main"
+pifa-evaluate = "ms_pred.evaluate:main"
+pifa-prepare = "ms_pred.prepare:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"ms_pred.DreaMS" = ["LICENSE"]
